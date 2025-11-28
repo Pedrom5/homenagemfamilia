@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homenagem à Minha Família</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>❤️ Minha Família</h1>
+        <p>Um lugar especial para guardar memórias e momentos inesquecíveis</p>
+    </header>
+
+    <main>
+        <section id="introducao">
+            <h2>Bem-vindo ao nosso álbum de memórias</h2>
+            <p>Esta página é uma homenagem à família mais incrível do mundo. Aqui guardamos nossos momentos especiais.</p>
+        </section>
+
+        <section id="membros">
+            <h2>👨‍👩‍👧‍👦 Membros da Família</h2>
+            <div id="listaMembros"></div>
+            
+            <div class="adicionar-membro">
+                <h3>Adicionar Novo Membro</h3>
+                <form id="formMembro">
+                    <input type="text" id="nomeMembro" placeholder="Nome do membro" required>
+                    <input type="text" id="papelMembro" placeholder="Papel (Ex: Pai, Mãe, Irmão)" required>
+                    <textarea id="descricaoMembro" placeholder="Descrição especial sobre essa pessoa..." required></textarea>
+                    <button type="submit" class="btn-adicionar">Adicionar Membro</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="memorias">
+            <h2>📸 Galeria de Memórias</h2>
+            <p>Nossos momentos especiais guardados com carinho</p>
+            
+            <div class="filtros">
+                <button class="btn-filtro ativo" data-categoria="todas">Todas</button>
+                <button class="btn-filtro" data-categoria="viagens">Viagens</button>
+                <button class="btn-filtro" data-categoria="festas">Festas</button>
+                <button class="btn-filtro" data-categoria="conquistas">Conquistas</button>
+            </div>
+
+            <div id="galeriaMemoria"></div>
+
+            <div class="adicionar-memoria">
+                <h3>Adicionar Nova Memória</h3>
+                <form id="formMemoria">
+                    <input type="text" id="tituloMemoria" placeholder="Título da memória" required>
+                    <select id="categoriaMemoria" required>
+                        <option value="">Selecione a categoria</option>
+                        <option value="viagens">Viagens</option>
+                        <option value="festas">Festas</option>
+                        <option value="conquistas">Conquistas</option>
+                    </select>
+                    <textarea id="descricaoMemoria" placeholder="Conte sobre esse momento especial..." required></textarea>
+                    <button type="submit" class="btn-adicionar">Adicionar Memória</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="mensagens">
+            <h2>💬 Mural de Mensagens</h2>
+            <p>Deixe uma mensagem especial para a família</p>
+            <p>Tenho tudo a agradeçer a minha familia, todos os momentos e as vivençias.</p>
+            
+            <div id="listaMensagens"></div>
+
+            <form id="formMensagem">
+                <input type="text" id="autorMensagem" placeholder="Seu nome" required>
+                <textarea id="textoMensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                <button type="submit" class="btn-adicionar">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>💙 Feito com amor para minha família | 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
